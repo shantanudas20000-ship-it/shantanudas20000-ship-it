@@ -162,13 +162,148 @@ A premium operations-management dashboard designed around the workflow:
 
 ---
 
-## 📚 Currently Learning
+## 🧠 Core Skills
 
-```text
-C / C++              ████████░░  80%
-Python               ██████░░░░  60%
-Data Structures      ██████░░░░  60%
-Algorithms           █████░░░░░  50%
-JavaScript           ████░░░░░░  40%
-Web Development      ███████░░░  70%
-Problem Solving      █████░░░░░  50%
+<div align="center">
+
+### 💻 Programming
+
+`C` `C++` `Python`
+
+### 🧠 Computer Science
+
+`Data Structures` `Algorithms` `OOP` `Problem Solving`
+
+### 🌐 Web Development
+
+`HTML` `CSS` `JavaScript`
+
+### 🔧 Tools
+
+`Git` `GitHub` `VS Code`
+
+</div>
+
+---
+
+## 🎯 2026 Goals
+
+- [ ] Strengthen Programming Fundamentals
+- [ ] Master Data Structures & Algorithms
+- [ ] Improve C/C++ Problem Solving
+- [ ] Become Stronger in Python
+- [ ] Improve JavaScript Skills
+- [ ] Build More Real-World Projects
+- [ ] Improve Web Development Skills
+- [ ] Learn Modern Development Technologies
+- [ ] Prepare for Placements
+- [ ] Become a Better Software Developer
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=shantanudas20000-ship-it&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shantanudas20000-ship-it&layout=compact&theme=tokyonight&hide_border=true" width="42%"/>
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=shantanudas20000-ship-it&theme=tokyonight&hide_border=true" width="70%"/>
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shantanudas20000-ship-it&theme=tokyo-night&hide_border=true" width="95%"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/shantanudas20000-ship-it">
+<img src="https://img.shields.io/badge/GitHub-Shantanu%20Das-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shantanudas20000">
+<img src="https://img.shields.io/badge/LinkedIn-Shantanu%20Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://shantanudas20000-ship-it.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-7F3FBF?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 💡 Developer Mindset
+
+<div align="center">
+
+### Learn → Build → Break → Fix → Improve → Repeat
+
+> **"Consistency beats perfection."**
+
+</div>
+
+---
+
+## ⚡ A Little More About Me
+
+<pre>
+name: Shantanu Das
+
+education: Computer Science & Engineering
+
+currently_learning:
+  - C
+  - C++
+  - Python
+  - Data Structures
+  - Algorithms
+  - JavaScript
+
+web:
+  - HTML
+  - CSS
+
+interests:
+  - Software Development
+  - Web Development
+  - Problem Solving
+  - Open Source
+  - Building Projects
+
+goal: Become a skilled Software Developer
+</pre>
+
+---
+
+<div align="center">
+
+## ⭐ Thanks for visiting my profile!
+
+If you find my projects interesting, feel free to ⭐ my repositories.
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F3FBF,100:4F46E5&height=120&section=footer" width="100%"/>
+
+</div>
